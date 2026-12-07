@@ -59,6 +59,6 @@ O exemplo cresce a cada aula no [repositório do modelo](https://github.com/Prof
 
 ---
 
-Declaração do uso de IA: Eu utilizai ia para revisão dos diagramas, protótipos e nas documentações.
+Declaração do uso de IA: Eu utilizei IA para revisão dos diagramas, protótipos e nas documentações.
 
 **Profe. Berssa** | Dr. João Henrique Berssanette
