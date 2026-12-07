@@ -41,7 +41,7 @@ A numeração é a do modelo de trabalho do IFPR, a mesma dos trabalhos de Proje
 
 ## Demonstração
 
-![Tela 1 - Registrar Entrada](../prototipos/tela-1.png)
+![Tela 1 - Registrar Entrada](prototipos/tela-1.png)
 
 ## Como este repositório funciona
 
